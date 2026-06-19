@@ -1,0 +1,52 @@
+# ── OS & Editor ──
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.fleet/
+.zed/
+.phpactor.json
+
+# ── Backend (Laravel) ──
+muvi-backend/vendor/
+muvi-backend/node_modules/
+muvi-backend/.env
+muvi-backend/.env.backup
+muvi-backend/.env.production
+muvi-backend/.phpunit.cache
+muvi-backend/.phpunit.result.cache
+muvi-backend/auth.json
+muvi-backend/public/build/
+muvi-backend/public/hot
+muvi-backend/public/storage
+muvi-backend/storage/*.key
+muvi-backend/storage/pail/
+muvi-backend/database/*.sqlite
+muvi-backend/database/*.sqlite-journal
+muvi-backend/Homestead.json
+muvi-backend/Homestead.yaml
+
+# ── Frontend (Vue + Vite) ──
+muvi-frontend/node_modules/
+muvi-frontend/dist/
+muvi-frontend/dist-ssr/
+muvi-frontend/coverage/
+muvi-frontend/*.local
+muvi-frontend/.eslintcache
+muvi-frontend/__screenshots__/
+muvi-frontend/*.timestamp-*-*.mjs
+
+# ── Logs ──
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
